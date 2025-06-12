@@ -1,5 +1,5 @@
 # <div align=center >文档</div>
-### <div align=center > [快速开始](快速开始) | 全部文档</div>
+### <div align=center > [快速开始](快速开始.md) | 全部文档</div>
 
 ## 简介
 本系统是一个校园墙自动运营系统，可以实现如下功能：
